@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using PetGuardian.Data;
 using PetGuardian.Data.Entities;
+using Microsoft.AspNetCore.Identity;
 
 namespace PetGuardian.Web
 {

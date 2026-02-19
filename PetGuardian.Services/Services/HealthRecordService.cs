@@ -8,15 +8,16 @@ using System.Text;
 using System.Threading.Tasks;
 using PetGuardian.Data.Entities;
 using PetGuardian.Services.Models.CareReminders;
+using PetGuardian.Services.Contracts;
 
 namespace PetGuardian.Services.Services
 {
-    public class HealthRecordService
+    public class HealthRecordService :IHealthRecord
     {
         private readonly PetDbContext _context;
         public HealthRecordService(PetDbContext context)
         {
-            context = _context;
+            _context = context;
         }
 
         public async Task<IReadOnlyCollection<HealthRecordListItemDto>> GetAllAsync()

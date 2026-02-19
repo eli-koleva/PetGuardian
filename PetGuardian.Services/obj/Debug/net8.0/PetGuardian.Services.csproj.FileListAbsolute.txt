@@ -9,11 +9,7 @@ C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuard
 C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\refint\PetGuardian.Services.dll
 C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.pdb
 C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\ref\PetGuardian.Services.dll
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.csproj.AssemblyReference.cache
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.AssemblyInfoInputs.cache
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.AssemblyInfo.cs
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.csproj.CoreCompileInputs.cache
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.dll
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\refint\PetGuardian.Services.dll
-C:\Users\Lenovo\Desktop\It Kariera\Проект\PetGuardian\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.pdb
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\bin\Debug\net8.0\PetGuardian.Data.dll
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\bin\Debug\net8.0\PetGuardian.Data.pdb
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.csproj.AssemblyReference.cache
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuard.7EBCB08E.Up2Date

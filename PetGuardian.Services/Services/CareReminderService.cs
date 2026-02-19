@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using PetGuardian.Data;
 using PetGuardian.Data.Entities;
+using PetGuardian.Services.Contracts;
 using PetGuardian.Services.Models.CareReminders;
 using System;
 using System.Collections.Generic;
@@ -10,12 +11,12 @@ using System.Threading.Tasks;
 
 namespace PetGuardian.Services.Services
 {
-    public class CareReminderService
+    public class CareReminderService :ICareReminder
     {
         private readonly PetDbContext _context;
         public CareReminderService(PetDbContext context)
         {
-            context = _context;
+            _context = context;
         }
 
         public async Task<IReadOnlyCollection<CareReminderListItemDto>> GetAllAsync()

@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using PetGuardian.Data;
 using PetGuardian.Data.Entities;
+using PetGuardian.Services.Contracts;
 using PetGuardian.Services.Models.Pets;
 using System;
 using System.Collections.Generic;
@@ -10,13 +11,13 @@ using System.Threading.Tasks;
 
 namespace PetGuardian.Services.Services
 {
-    public class PetService
+    public class PetService :IPetService
     {
         private readonly PetDbContext _context;
 
         public PetService(PetDbContext context)
         {
-            context = _context;
+            _context = context;
         }
 
         public async Task<IReadOnlyCollection<PetListItemDto>> GetAllAsync()
