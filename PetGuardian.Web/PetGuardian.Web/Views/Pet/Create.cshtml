@@ -1,0 +1,197 @@
+﻿@model PetGuardian.Web.ViewModels.Pets.PetCreateViewModel
+@{
+    ViewData["Title"] = "Create Pet";
+}
+
+<style>
+    :root {
+        --ink: #564D65;
+        --muted: #ADA8B6;
+        --mint: #E8FCCF;
+        --green: #137547;
+        --greenDark: #054A29;
+        --border: rgba(86,77,101,.18);
+        --shadow: 0 18px 55px rgba(0,0,0,.10);
+        --radius: 22px;
+    }
+
+    .pg-wrap {
+        min-height: calc(100vh - 160px);
+        display: grid;
+        place-items: center;
+        padding: 36px 0;
+        background: radial-gradient(1100px 480px at 50% -20%, rgba(232,252,207,.85), transparent 60%), radial-gradient(900px 380px at 12% 22%, rgba(173,168,182,.20), transparent 55%), radial-gradient(900px 380px at 88% 28%, rgba(19,117,71,.14), transparent 55%), #fff;
+        border-radius: 18px;
+    }
+
+    .pg-card {
+        width: min(820px, 100%);
+        background: rgba(255,255,255,.92);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+    }
+
+    .pg-head {
+        padding: 18px 20px;
+        border-bottom: 1px solid rgba(0,0,0,.06);
+        background: linear-gradient(135deg, rgba(5,74,41,.08), rgba(232,252,207,.75));
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .pg-title {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 950;
+        color: var(--ink);
+        letter-spacing: -0.02em;
+    }
+
+    .pg-sub {
+        margin: 4px 0 0;
+        color: rgba(86,77,101,.78);
+        font-size: 13.5px;
+    }
+
+    .pg-body {
+        padding: 18px 20px 20px;
+    }
+
+    .pg-btn {
+        border-radius: 16px;
+        padding: 10px 14px;
+        font-weight: 900;
+        border: 1px solid transparent;
+        transition: transform .06s ease, filter .15s ease, box-shadow .15s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .pg-btn:active {
+            transform: translateY(1px);
+        }
+
+    .pg-primary {
+        color: #fff;
+        background: linear-gradient(135deg, var(--green), var(--greenDark));
+        box-shadow: 0 14px 28px rgba(5,74,41,.16);
+    }
+
+        .pg-primary:hover {
+            filter: brightness(1.02);
+            color: #fff;
+        }
+
+    .pg-ghost {
+        color: var(--ink);
+        background: rgba(173,168,182,.18);
+        border-color: rgba(86,77,101,.16);
+    }
+
+        .pg-ghost:hover {
+            box-shadow: 0 0 0 4px rgba(173,168,182,.22);
+            color: var(--ink);
+        }
+
+    .pg-validation {
+        border: 1px solid rgba(220,53,69,.22);
+        background: rgba(220,53,69,.06);
+        padding: 12px;
+        border-radius: 16px;
+        margin-bottom: 14px;
+    }
+
+    .pg-label {
+        font-weight: 950;
+        font-size: 13px;
+        color: var(--ink);
+        margin-bottom: 6px;
+    }
+
+    .pg-input {
+        border-radius: 18px;
+        border: 1px solid rgba(86,77,101,.22);
+        padding: 12px 14px;
+        color: var(--ink);
+    }
+
+        .pg-input:focus {
+            border-color: rgba(19,117,71,.55);
+            box-shadow: 0 0 0 4px rgba(19,117,71,.16);
+        }
+
+    .text-danger {
+        font-weight: 700;
+    }
+</style>
+
+<div class="pg-wrap">
+    <div class="container">
+        <div class="pg-card">
+            <div class="pg-head">
+                <div>
+                    <h1 class="pg-title">Create Pet</h1>
+                    <p class="pg-sub">Fill in the details below.</p>
+                </div>
+                <a class="pg-btn pg-ghost" asp-area="" asp-controller="Pet" asp-action="Index">← Back</a>
+            </div>
+
+            <div class="pg-body">
+                <form asp-area="" asp-controller="Pet" asp-action="Create" method="post" novalidate>
+                    <div asp-validation-summary="ModelOnly" class="pg-validation text-danger" role="alert"></div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="pg-label">Name</div>
+                            <input asp-for="Name" class="form-control pg-input" placeholder="e.g. Bella" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="pg-label">Species</div>
+                            <input asp-for="Species" class="form-control pg-input" placeholder="e.g. Dog / Cat" />
+                            <span asp-validation-for="Species" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="pg-label">Breed</div>
+                            <input asp-for="Breed" class="form-control pg-input" placeholder="e.g. Golden Retriever" />
+                            <span asp-validation-for="Breed" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="pg-label">Birth Date</div>
+                            <input asp-for="BirthDate" type="date" class="form-control pg-input" />
+                            <span asp-validation-for="BirthDate" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="pg-label">Weight</div>
+                            <input asp-for="Weight" type="number" step="0.01" class="form-control pg-input" placeholder="e.g. 12.5" />
+                            <span asp-validation-for="Weight" class="text-danger"></span>
+                        </div>
+
+                        
+                    </div>
+
+                    <div class="d-flex gap-2 mt-4 flex-wrap">
+                        <button type="submit" class="pg-btn pg-primary">Create</button>
+                        <a class="pg-btn pg-ghost" asp-area="" asp-controller="Pet" asp-action="Index">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

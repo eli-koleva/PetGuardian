@@ -27,3 +27,4 @@ C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Data\obj\Debug\net8.0\refint\Pet
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Data\obj\Debug\net8.0\PetGuardian.Data.pdb
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Data\obj\Debug\net8.0\PetGuardian.Data.genruntimeconfig.cache
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Data\obj\Debug\net8.0\ref\PetGuardian.Data.dll
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Data\obj\Debug\net8.0\PetGuardian.Data.sourcelink.json

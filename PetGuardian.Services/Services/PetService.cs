@@ -41,6 +41,28 @@ namespace PetGuardian.Services.Services
             return pets;
         }
 
+        public async Task<IReadOnlyCollection<PetListItemDto>> GetAllByUserAsync(string userId)
+        {
+            var pets = await _context.Pets
+                .AsNoTracking()
+                .OrderBy(p => p.Id)
+                .Include(p => p.Owner)
+                .Where(p => p.OwnerId == userId)
+                .Select(p => new PetListItemDto
+                {
+                    Id = p.Id,
+                    Name = p.Name,
+                    Species = p.Species,
+                    Breed = p.Breed,
+                    BirthDate = p.BirthDate,
+                    Weight = p.Weight,
+                    OwnerName = $"{p.Owner.FirstName} {p.Owner.LastName}",
+                })
+                .ToListAsync();
+
+            return pets;
+        }
+
         public async Task CreateAsync(PetCreateDto dto)
         {
             var entity = new Pet

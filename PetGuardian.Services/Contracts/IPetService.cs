@@ -10,6 +10,7 @@ namespace PetGuardian.Services.Contracts
     public interface IPetService
     {
         Task<IReadOnlyCollection<PetListItemDto>> GetAllAsync();
+        Task<IReadOnlyCollection<PetListItemDto>> GetAllByUserAsync(string userId);
         Task CreateAsync(PetCreateDto dto);
         Task<bool> UpdateAsync(PetEditDto dto);
         Task<PetDeleteDto?> GetForDeleteAsync(int id);

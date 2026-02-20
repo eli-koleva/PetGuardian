@@ -1,30 +1,49 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using PetGuardian.Services.Contracts;
 using PetGuardian.Services.Models.CareReminders;
 using PetGuardian.Web.ViewModels.CareReminders;
+using System.Security.Claims;
 
-namespace PetGuardian.Web.Areas.Admin.Controllers
+namespace PetGuardian.Web.Controllers
 {
-   // [Area("Admin")]
-   // [Authorize(Roles = "Admin")]
-    public class CareRemindersController : Controller
+    [Authorize]
+    public class CareReminderController : Controller
     {
         private readonly ICareReminder _careReminders;
+        private readonly IPUserService _userService;
 
-        public CareRemindersController(ICareReminder careReminders)
+        public CareReminderController(ICareReminder careReminders, IPUserService userService)
         {
             _careReminders = careReminders;
+            _userService = userService;
         }
 
         public async Task<IActionResult> Index()
         {
-            var model = await _careReminders.GetAllAsync(); 
-            return View(model);
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var myPets = await _userService.GetPetsAsync(ownerId);
+
+            var petNames = myPets.ToDictionary(p => p.Id, p => p.Name);
+            ViewBag.PetNames = petNames;
+
+            var model = await _careReminders.GetAllAsync();
+            var onlyMine = model.Where(r => petNames.ContainsKey(r.PetId)).ToList();
+
+            return View(onlyMine);
         }
 
-        public IActionResult Create()
+        public async Task<IActionResult> Create()
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            ViewBag.Pets = new SelectList(pets, "Id", "Name");
+
             return View(new CareReminderCreateViewModel());
         }
 
@@ -32,8 +51,20 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(CareReminderCreateViewModel vm)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            ViewBag.Pets = new SelectList(pets, "Id", "Name", vm.PetId);
+
             if (!ModelState.IsValid)
                 return View(vm);
+
+            if (!pets.Any(p => p.Id == vm.PetId))
+            {
+                ModelState.AddModelError(nameof(vm.PetId), "Invalid pet selection.");
+                return View(vm);
+            }
 
             var dto = new CareReminderCreateDto
             {
@@ -48,9 +79,18 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
 
         public async Task<IActionResult> Edit(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
 
             var item = (await _careReminders.GetAllAsync()).FirstOrDefault(r => r.Id == id);
             if (item is null) return NotFound();
+
+            if (!pets.Any(p => p.Id == item.PetId))
+                return Forbid();
+
+            ViewBag.Pets = new SelectList(pets, "Id", "Name", item.PetId);
 
             var vm = new CareReminderEditViewModel
             {
@@ -67,6 +107,15 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(CareReminderEditViewModel vm)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            ViewBag.Pets = new SelectList(pets, "Id", "Name", vm.PetId);
+
+            if (!pets.Any(p => p.Id == vm.PetId))
+                return Forbid();
+
             if (!ModelState.IsValid)
                 return View(vm);
 
@@ -86,16 +135,37 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
 
         public async Task<IActionResult> Delete(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            var myPetIds = pets.Select(p => p.Id).ToHashSet();
+
             var model = await _careReminders.GetForDeleteAsync(id);
             if (model is null) return NotFound();
 
-            return View(model); 
+            if (!myPetIds.Contains(model.PetId))
+                return Forbid();
+
+            return View(model);
         }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            var myPetIds = pets.Select(p => p.Id).ToHashSet();
+
+            var model = await _careReminders.GetForDeleteAsync(id);
+            if (model is null) return NotFound();
+
+            if (!myPetIds.Contains(model.PetId))
+                return Forbid();
+
             var deleted = await _careReminders.DeleteAsync(id);
             if (!deleted)
             {

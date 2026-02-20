@@ -29,3 +29,4 @@ C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Services\bin\Debug\net8.0\PetGua
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Services\bin\Debug\net8.0\PetGuardian.Data.pdb
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuard.7EBCB08E.Up2Date
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\ref\PetGuardian.Services.dll
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Services\obj\Debug\net8.0\PetGuardian.Services.sourcelink.json

@@ -535,3 +535,4 @@ C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Web\PetGuardian.Web\obj\Debug\ne
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Web\PetGuardian.Web\obj\Debug\net8.0\PetGuard.18F4B5AB.Up2Date
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Web\PetGuardian.Web\obj\Debug\net8.0\PetGuardian.Web.genruntimeconfig.cache
 C:\Users\Lenovo\Desktop\PetGuardian\PetGuardian.Web\PetGuardian.Web\obj\Debug\net8.0\ref\PetGuardian.Web.dll
+C:\Users\Tedi\Desktop\PetGuardian\PetGuardian.Web\PetGuardian.Web\obj\Debug\net8.0\PetGuardian.Web.sourcelink.json
