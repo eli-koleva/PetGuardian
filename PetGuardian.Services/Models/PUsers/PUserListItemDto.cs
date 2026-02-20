@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace PetGuardian.Services.Models.Owners
 {
-    internal class PUserListItemDto
+    public class PUserListItemDto
     {
         public string FirstName { get; set; } = null!;
         public string LastName { get; set; } = null!;

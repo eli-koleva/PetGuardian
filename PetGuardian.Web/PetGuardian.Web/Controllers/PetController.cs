@@ -6,8 +6,8 @@ using PetGuardian.Web.ViewModels.Pets;
 
 namespace PetGuardian.Web.Areas.Admin.Controllers
 {
-    [Area("Admin")]
-    [Authorize(Roles = "Admin")]
+   // [Area("Admin")]
+    //[Authorize(Roles = "Admin")]
     public class PetsController : Controller
     {
         private readonly IPetService _pets;
@@ -17,20 +17,18 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             _pets = pets;
         }
 
-        // GET: /Admin/Pets
+   
         public async Task<IActionResult> Index()
         {
-            var model = await _pets.GetAllAsync(); // returns PetListItemDto list
+            var model = await _pets.GetAllAsync(); 
             return View(model);
         }
 
-        // GET: /Admin/Pets/Create
         public IActionResult Create()
         {
             return View(new PetCreateViewModel());
         }
 
-        // POST: /Admin/Pets/Create
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(PetCreateViewModel vm)
@@ -52,10 +50,8 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/Pets/Edit/5
         public async Task<IActionResult> Edit(int id)
         {
-            // Your service doesn't have GetForEditAsync, so we reuse GetAllAsync
             var pet = (await _pets.GetAllAsync()).FirstOrDefault(p => p.Id == id);
             if (pet is null) return NotFound();
 
@@ -74,7 +70,6 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return View(vm);
         }
 
-        // POST: /Admin/Pets/Edit
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(PetEditViewModel vm)
@@ -99,16 +94,15 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/Pets/Delete/5
         public async Task<IActionResult> Delete(int id)
         {
             var model = await _pets.GetForDeleteAsync(id);
             if (model is null) return NotFound();
 
-            return View(model); // view can use PetDeleteDto directly
+            return View(model); 
         }
 
-        // POST: /Admin/Pets/DeleteConfirmed/5
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)

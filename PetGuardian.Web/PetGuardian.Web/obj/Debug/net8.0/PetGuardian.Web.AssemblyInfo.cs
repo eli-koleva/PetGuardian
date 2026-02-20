@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PetGuardian.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aea64024d291c219641dde3993ceeaf6090aa827")]
 [assembly: System.Reflection.AssemblyProductAttribute("PetGuardian.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PetGuardian.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

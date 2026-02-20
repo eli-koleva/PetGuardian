@@ -1,149 +1,145 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\",
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\pets\\petdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\pets\\petdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\healthrecords\\healthrecordeditviewmodel.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\healthrecords\\healthrecordeditviewmodel.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\pets\\petcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\pets\\petcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\healthrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\healthrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\services\\healthrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\services\\healthrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\careremindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\careremindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\pets\\petlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\pets\\petlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\pets\\peteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\pets\\peteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\pets\\petdeleteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\pets\\petdeleteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\services\\carereminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\services\\carereminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\carereminders\\careremindereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\carereminders\\careremindereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\carereminders\\careremindercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\carereminders\\careremindercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\carereminders\\carereminderlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\carereminders\\carereminderlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\viewmodels\\carereminders\\carereminderdeleteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\viewmodels\\carereminders\\carereminderdeleteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\entities\\puser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\entities\\puser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\migrations\\20260217190206_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\migrations\\20260217190206_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\carereminders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\carereminders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\contracts\\ipetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\contracts\\ipetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\carereminders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\carereminders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\petguardian.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\petguardian.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\carereminders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\carereminders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\carereminders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\carereminders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\careremindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\careremindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\healthrecords\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\healthrecords\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\migrations\\petdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\migrations\\petdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\healthrecords\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\healthrecords\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\healthrecords\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\healthrecords\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\healthrecords\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\healthrecords\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\healthrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\healthrecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\services\\healthrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\services\\healthrecordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\pets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\pets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\pets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\pets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\pets\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\pets\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\pets\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\pets\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.data\\entities\\puser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\entities\\puser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.data\\migrations\\petdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\migrations\\petdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.web\\petguardian.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.web\\petguardian.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{141DB712-FC8B-44F3-80A1-A1509F586860}|PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj|solutionrelative:petguardian.web\\petguardian.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\entities\\carereminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.data\\entities\\carereminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\entities\\carereminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\entities\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.data\\entities\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\entities\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\models\\pets\\petlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\models\\pets\\petlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\models\\pets\\petlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\models\\pets\\petcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\models\\pets\\petcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\models\\pets\\petcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.data\\petdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.data\\petdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F0CA21A8-E5CD-43EB-8B11-8B9623912971}|PetGuardian.Data\\PetGuardian.Data.csproj|solutionrelative:petguardian.data\\petdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\models\\pets\\peteditdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\models\\pets\\peteditdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\models\\pets\\peteditdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\models\\pets\\petdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\models\\pets\\petdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\models\\pets\\petdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\tedi\\desktop\\petguardian\\petguardian.services\\models\\pets\\petdeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|c:\\users\\lenovo\\desktop\\petguardian\\petguardian.services\\models\\pets\\petdeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{275E306E-F8A5-4CFC-BAFF-2F16BC2645AE}|PetGuardian.Services\\PetGuardian.Services.csproj|solutionrelative:petguardian.services\\models\\pets\\petdeletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -154,234 +150,287 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HealthRecordEditViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\HealthRecords\\HealthRecordEditViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\HealthRecords\\HealthRecordEditViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\HealthRecords\\HealthRecordEditViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\HealthRecords\\HealthRecordEditViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:48:30.508Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "HealthRecordController.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:48:15.883Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PetDetailsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDetailsViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDetailsViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDetailsViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDetailsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:37:43.954Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "PetEditViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetEditViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetEditViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetEditViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetEditViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:37:53.152Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PetCreateViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetCreateViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetCreateViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetCreateViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetCreateViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:37:19.487Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "HealthRecordService.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\HealthRecordService.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Services\\Services\\HealthRecordService.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\HealthRecordService.cs",
-              "RelativeToolTip": "PetGuardian.Services\\Services\\HealthRecordService.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAkwFAAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:36:25.545Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "PetDeleteViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDeleteViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDeleteViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDeleteViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetDeleteViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:37:33.454Z",
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Edit.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Edit.cshtml",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAIwLQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:37:22.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "PetListItemViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetListItemViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetListItemViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetListItemViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\Pets\\PetListItemViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:38:01.828Z",
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Delete.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:37:41.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "CareReminderController.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
               "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
               "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\CareReminderController.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAowBsAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:26:40.579Z",
+              "WhenOpened": "2026-02-20T13:23:21.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Index.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Index.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAIwA0BAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:38:48.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Create.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Create.cshtml",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAIwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:39:11.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Edit.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Edit.cshtml",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAIwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:39:26.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Delete.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\CareReminders\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:39:46.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwB8AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T12:08:51.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Create.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:36:52.676Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "CareReminderService.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\CareReminderService.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Services\\Services\\CareReminderService.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\CareReminderService.cs",
-              "RelativeToolTip": "PetGuardian.Services\\Services\\CareReminderService.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:36:32.536Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Index.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\HealthRecords\\Index.cshtml",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAIwO4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:36:29.398Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "CareReminderEditViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderEditViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderEditViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderEditViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderEditViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Title": "HealthRecordService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\HealthRecordService.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Services\\Services\\HealthRecordService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\HealthRecordService.cs",
+              "RelativeToolTip": "PetGuardian.Services\\Services\\HealthRecordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:32:41.798Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CareReminderCreateViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderCreateViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderCreateViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderCreateViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderCreateViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:32:10.166Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "PetService.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\PetService.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Services\\Services\\PetService.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\PetService.cs",
-              "RelativeToolTip": "PetGuardian.Services\\Services\\PetService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:16:03.298Z",
+              "WhenOpened": "2026-02-20T14:41:58.21Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "CareReminderListItemViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderListItemViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderListItemViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderListItemViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderListItemViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:32:58.224Z",
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Create.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Create.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:27:03.598Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "CareReminderDeleteViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderDeleteViewModel.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderDeleteViewModel.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderDeleteViewModel.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\ViewModels\\CareReminders\\CareReminderDeleteViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Program.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Program.cs",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:32:30.258Z",
+              "WhenOpened": "2026-02-20T14:31:24.171Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "20260217190206_InitialMigration.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\20260217190206_InitialMigration.Designer.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Data\\Migrations\\20260217190206_InitialMigration.Designer.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\20260217190206_InitialMigration.Designer.cs",
-              "RelativeToolTip": "PetGuardian.Data\\Migrations\\20260217190206_InitialMigration.Designer.cs",
-              "ViewState": "AgIAAG8BAAAAAAAAAAAkwIIBAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T12:16:22.297Z"
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Delete.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:28:21.366Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAAB0AAAAWAAAAAAAAAA==",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Edit.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Edit.cshtml",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAiwNAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T12:08:51.524Z"
+              "WhenOpened": "2026-02-20T13:27:41.769Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\PetController.cs",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\PetController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:23:29.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HealthRecordController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HealthRecordController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:23:23.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:23:26.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PetService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\PetService.cs",
+              "RelativeDocumentMoniker": "PetGuardian.Services\\Services\\PetService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Services\\PetService.cs",
+              "RelativeToolTip": "PetGuardian.Services\\Services\\PetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T14:28:40.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Index.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Pets\\Index.cshtml",
+              "ViewState": "AgIAANkAAAAAAAAAAAAiwP8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:26:00.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAiwOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T16:54:04.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
               "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -389,23 +438,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IPetService.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Contracts\\IPetService.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Services\\Contracts\\IPetService.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Contracts\\IPetService.cs",
-              "RelativeToolTip": "PetGuardian.Services\\Contracts\\IPetService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T15:15:48.131Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 24,
               "Title": "PUser.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\PUser.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\PUser.cs",
               "RelativeDocumentMoniker": "PetGuardian.Data\\Entities\\PUser.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\PUser.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\PUser.cs",
               "RelativeToolTip": "PetGuardian.Data\\Entities\\PUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -414,70 +451,36 @@
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "PetGuardian.Services.csproj",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
-              "RelativeDocumentMoniker": "PetGuardian.Services\\PetGuardian.Services.csproj",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
-              "RelativeToolTip": "PetGuardian.Services\\PetGuardian.Services.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-19T15:13:58.28Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Register.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ViewState": "AgIAAH8AAAAAAAAAAAAUwJgAAABOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T12:00:11.092Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
               "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAiwF8AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T12:00:07.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAYwD8AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T11:59:46.073Z"
+              "WhenOpened": "2026-02-19T12:00:07.922Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAAPkAAAAAAAAAAAAIwBgBAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T11:59:04.882Z"
+              "WhenOpened": "2026-02-19T11:59:04.882Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "PetDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
               "RelativeToolTip": "PetGuardian.Data\\Migrations\\PetDbContextModelSnapshot.cs",
               "ViewState": "AgIAAGwBAAAAAAAAAAAkwIgBAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -487,9 +490,9 @@
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -498,22 +501,10 @@
             {
               "$type": "Document",
               "DocumentIndex": 27,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\appsettings.json",
-              "RelativeDocumentMoniker": "PetGuardian.Web\\PetGuardian.Web\\appsettings.json",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\appsettings.json",
-              "RelativeToolTip": "PetGuardian.Web\\PetGuardian.Web\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-17T20:32:20.577Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
               "Title": "CareReminder.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\CareReminder.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\CareReminder.cs",
               "RelativeDocumentMoniker": "PetGuardian.Data\\Entities\\CareReminder.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\CareReminder.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\CareReminder.cs",
               "RelativeToolTip": "PetGuardian.Data\\Entities\\CareReminder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -521,11 +512,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 31,
               "Title": "PetDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetDbContext.cs",
               "RelativeDocumentMoniker": "PetGuardian.Data\\PetDbContext.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetDbContext.cs",
               "RelativeToolTip": "PetGuardian.Data\\PetDbContext.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -533,11 +524,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 32,
               "Title": "PetEditDto.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
               "RelativeDocumentMoniker": "PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
               "RelativeToolTip": "PetGuardian.Services\\Models\\Pets\\PetEditDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -545,11 +536,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 30,
               "Title": "PetCreateDto.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
               "RelativeDocumentMoniker": "PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
               "RelativeToolTip": "PetGuardian.Services\\Models\\Pets\\PetCreateDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -557,11 +548,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 28,
               "Title": "Pet.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\Pet.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\Pet.cs",
               "RelativeDocumentMoniker": "PetGuardian.Data\\Entities\\Pet.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\Pet.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\Entities\\Pet.cs",
               "RelativeToolTip": "PetGuardian.Data\\Entities\\Pet.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -569,11 +560,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 29,
               "Title": "PetListItemDto.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
               "RelativeDocumentMoniker": "PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
               "RelativeToolTip": "PetGuardian.Services\\Models\\Pets\\PetListItemDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -581,11 +572,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 33,
               "Title": "PetDetailsDto.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
               "RelativeDocumentMoniker": "PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
               "RelativeToolTip": "PetGuardian.Services\\Models\\Pets\\PetDetailsDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -593,11 +584,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 34,
               "Title": "PetDeleteDto.cs",
-              "DocumentMoniker": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
               "RelativeDocumentMoniker": "PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
-              "ToolTip": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
               "RelativeToolTip": "PetGuardian.Services\\Models\\Pets\\PetDeleteDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
