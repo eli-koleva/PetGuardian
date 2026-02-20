@@ -6,8 +6,8 @@ using PetGuardian.Web.ViewModels.CareReminders;
 
 namespace PetGuardian.Web.Areas.Admin.Controllers
 {
-    [Area("Admin")]
-    [Authorize(Roles = "Admin")]
+   // [Area("Admin")]
+   // [Authorize(Roles = "Admin")]
     public class CareRemindersController : Controller
     {
         private readonly ICareReminder _careReminders;
@@ -17,20 +17,17 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             _careReminders = careReminders;
         }
 
-        // GET: /Admin/CareReminders
         public async Task<IActionResult> Index()
         {
-            var model = await _careReminders.GetAllAsync(); // returns DTO list
+            var model = await _careReminders.GetAllAsync(); 
             return View(model);
         }
 
-        // GET: /Admin/CareReminders/Create
         public IActionResult Create()
         {
             return View(new CareReminderCreateViewModel());
         }
 
-        // POST: /Admin/CareReminders/Create
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(CareReminderCreateViewModel vm)
@@ -49,11 +46,9 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/CareReminders/Edit/5
         public async Task<IActionResult> Edit(int id)
         {
-            // Your service currently doesn't have GetForEditAsync / GetByIdAsync,
-            // so we reuse GetAllAsync and pick the item.
+
             var item = (await _careReminders.GetAllAsync()).FirstOrDefault(r => r.Id == id);
             if (item is null) return NotFound();
 
@@ -68,7 +63,6 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return View(vm);
         }
 
-        // POST: /Admin/CareReminders/Edit
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(CareReminderEditViewModel vm)
@@ -90,16 +84,14 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/CareReminders/Delete/5
         public async Task<IActionResult> Delete(int id)
         {
             var model = await _careReminders.GetForDeleteAsync(id);
             if (model is null) return NotFound();
 
-            return View(model); // you can use the DeleteDto directly in the view
+            return View(model); 
         }
 
-        // POST: /Admin/CareReminders/DeleteConfirmed/5
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)

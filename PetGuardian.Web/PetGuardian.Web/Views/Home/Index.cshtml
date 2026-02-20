@@ -1,8 +1,233 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home - PetGuardian";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<style>
+    :root {
+        /* 👉 Replace these with the colors you sent me */
+        --pg-primary: #2AA198; /* main */
+        --pg-secondary: #6C5CE7; /* secondary */
+        --pg-accent: #FF6B6B; /* accent */
+        --pg-bg: #F7F9FC; /* background */
+        --pg-dark: #1F2937; /* text */
+        --pg-muted: #6B7280; /* muted text */
+    }
+
+    .pg-page {
+        background: var(--pg-bg);
+    }
+
+    /* HERO */
+    .pg-hero {
+        background: linear-gradient(135deg, var(--pg-primary), var(--pg-secondary));
+        color: white;
+        border-radius: 1.5rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .pg-hero::after {
+            content: "";
+            position: absolute;
+            inset: -40%;
+            background: radial-gradient(circle at 20% 30%, rgba(255,255,255,.18), transparent 55%), radial-gradient(circle at 80% 20%, rgba(255,255,255,.14), transparent 55%), radial-gradient(circle at 40% 85%, rgba(255,255,255,.10), transparent 55%);
+            transform: rotate(10deg);
+        }
+
+        .pg-hero > .container {
+            position: relative;
+            z-index: 1;
+        }
+
+    .pg-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: .5rem;
+        padding: .35rem .75rem;
+        border-radius: 999px;
+        background: rgba(255,255,255,.18);
+        border: 1px solid rgba(255,255,255,.28);
+        font-weight: 600;
+        letter-spacing: .2px;
+    }
+
+    .pg-btn-primary {
+        background: var(--pg-accent);
+        border-color: var(--pg-accent);
+        color: white;
+    }
+
+        .pg-btn-primary:hover {
+            filter: brightness(.95);
+            color: white;
+        }
+
+    .pg-btn-outline {
+        border-color: rgba(255,255,255,.75);
+        color: white;
+    }
+
+        .pg-btn-outline:hover {
+            background: rgba(255,255,255,.14);
+            color: white;
+        }
+
+    /* FEATURES */
+    .pg-section-title {
+        color: var(--pg-dark);
+    }
+
+    .pg-card {
+        border: 0;
+        border-radius: 1.25rem;
+        box-shadow: 0 8px 24px rgba(15,23,42,.08);
+        transition: transform .18s ease, box-shadow .18s ease;
+        height: 100%;
+        background: white;
+    }
+
+        .pg-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 34px rgba(15,23,42,.12);
+        }
+
+    .pg-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, rgba(42,161,152,.18), rgba(108,92,231,.18));
+        border: 1px solid rgba(15,23,42,.06);
+        margin: 0 auto;
+    }
+
+    .pg-card p {
+        color: var(--pg-muted);
+    }
+
+    /* ABOUT */
+    .pg-about {
+        background: white;
+        border-radius: 1.5rem;
+        box-shadow: 0 10px 30px rgba(15,23,42,.08);
+        overflow: hidden;
+    }
+
+        .pg-about img {
+            border-radius: 1.25rem;
+            box-shadow: 0 10px 30px rgba(15,23,42,.12);
+        }
+
+    /* CTA */
+    .pg-cta {
+        background: linear-gradient(135deg, rgba(42,161,152,.12), rgba(108,92,231,.12));
+        border: 1px solid rgba(15,23,42,.06);
+        border-radius: 1.5rem;
+    }
+</style>
+
+<div class="pg-page">
+
+    <!-- HERO SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <div class="pg-hero p-5 p-md-6">
+                <div class="pg-badge mb-3">🐾 PetGuardian <span style="opacity:.9;">•</span> Care made simple</div>
+
+                <h1 class="display-4 fw-bold mb-3">Welcome to PetGuardian</h1>
+                <p class="lead mb-4" style="max-width: 52rem; opacity:.95;">
+                    Your trusted digital assistant for pet care, health, and happiness.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-lg pg-btn-primary px-4" href="/Users/Create">Get Started</a>
+                    <a class="btn btn-lg pg-btn-outline px-4" href="/Pets">View Pets</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center pg-section-title mb-5">Why choose PetGuardian?</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="pg-card p-4 text-center">
+                        <div class="pg-icon mb-3">
+                            <i class="bi bi-heart-fill" style="font-size: 1.6rem; color: var(--pg-accent);"></i>
+                        </div>
+                        <h4 class="mt-2">Health Tracking</h4>
+                        <p class="mb-0">Manage health records, vaccinations, and medical checkups for your beloved pets.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="pg-card p-4 text-center">
+                        <div class="pg-icon mb-3">
+                            <i class="bi bi-calendar-check-fill" style="font-size: 1.6rem; color: var(--pg-secondary);"></i>
+                        </div>
+                        <h4 class="mt-2">Care Reminders</h4>
+                        <p class="mb-0">Never miss a vet appointment or feeding time again with our smart reminder system.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="pg-card p-4 text-center">
+                        <div class="pg-icon mb-3">
+                            <i class="bi bi-people-fill" style="font-size: 1.6rem; color: var(--pg-primary);"></i>
+                        </div>
+                        <h4 class="mt-2">Multi-Pet Support</h4>
+                        <p class="mb-0">Manage multiple pets easily from one platform — cats, dogs, or even turtles!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <div class="pg-about p-4 p-md-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-6">
+                        <img src="https://cdn.pixabay.com/photo/2017/09/25/13/12/dog-2785074_960_720.jpg"
+                             alt="Happy Pet" class="img-fluid">
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="pg-section-title">About PetGuardian</h2>
+                        <p style="color: var(--pg-muted);">
+                            We created PetGuardian because we know how much your pets mean to you.
+                            Our mission is to make pet care simple, organized, and joyful for every pet owner.
+                            Join us and experience the future of pet management today!
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge rounded-pill" style="background: rgba(42,161,152,.15); color: var(--pg-dark);">Organized</span>
+                            <span class="badge rounded-pill" style="background: rgba(108,92,231,.15); color: var(--pg-dark);">Smart reminders</span>
+                            <span class="badge rounded-pill" style="background: rgba(255,107,107,.15); color: var(--pg-dark);">Pet-first</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <div class="pg-cta p-4 p-md-5 text-center">
+                <h2 class="pg-section-title mb-2">Contact Us</h2>
+                <p class="mb-4" style="color: var(--pg-muted);">If you have any questions or feedback, don't hesitate to reach out!</p>
+                <a class="btn btn-lg px-4"
+                   style="background: var(--pg-primary); border-color: var(--pg-primary); color: white;"
+                   href="mailto:support@petguardian.com">
+                    Email Support
+                </a>
+            </div>
+        </div>
+    </section>
+
 </div>

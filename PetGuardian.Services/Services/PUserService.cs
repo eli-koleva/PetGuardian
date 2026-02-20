@@ -1,6 +1,7 @@
 ﻿using PetGuardian.Data;
 using PetGuardian.Services.Models.Owners;
 using PetGuardian.Services.Models.Pets;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,15 +16,34 @@ namespace PetGuardian.Services.Services
 
         public PUserService(PetDbContext context)
         {
-            context = _context;
+            _context = context;
         }
 
-        public async Task<IReadOnlyCollection<PUserListItemDto>> GetAllAsync()
+        //public async Task<IReadOnlyCollection<PUserListItemDto>> GetAllAsync()
+        //{
+        //    var pets = await _context.Pets
+        //        .AsNoTracking()
+        //        .OrderBy(p => p.Id)
+        //        .Include(p => p.Owner)
+        //        .Select(p => new PetListItemDto
+        //        {
+        //            Id = p.Id,
+        //            Name = p.Name,
+        //            Species = p.Species,
+        //            Breed = p.Breed,
+        //            BirthDate = p.BirthDate,
+        //            Weight = p.Weight,
+        //            OwnerName = $"{p.Owner.FirstName} {p.Owner.LastName}",
+        //        })
+        //        .ToListAsync();
+
+        //    return pets;
+        //}
+        public async Task<IReadOnlyCollection<PetListItemDto>> GetAllAsync()
         {
-            var pets = await _context.Pets
+            return await _context.Pets
                 .AsNoTracking()
                 .OrderBy(p => p.Id)
-                .Include(p => p.Owner)
                 .Select(p => new PetListItemDto
                 {
                     Id = p.Id,
@@ -32,11 +52,10 @@ namespace PetGuardian.Services.Services
                     Breed = p.Breed,
                     BirthDate = p.BirthDate,
                     Weight = p.Weight,
-                    OwnerName = $"{p.Owner.FirstName} {p.Owner.LastName}",
+                    OwnerName = p.Owner.FirstName + " " + p.Owner.LastName
                 })
                 .ToListAsync();
-
-            return pets;
         }
+
     }
 }

@@ -6,8 +6,8 @@ using PetGuardian.Web.ViewModels.HealthRecords;
 
 namespace PetGuardian.Web.Areas.Admin.Controllers
 {
-    [Area("Admin")]
-    [Authorize(Roles = "Admin")]
+   // [Area("Admin")]
+    //[Authorize(Roles = "Admin")]
     public class HealthRecordsController : Controller
     {
         private readonly IHealthRecord _healthRecords;
@@ -17,20 +17,17 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             _healthRecords = healthRecords;
         }
 
-        // GET: /Admin/HealthRecords
         public async Task<IActionResult> Index()
         {
-            var model = await _healthRecords.GetAllAsync(); // returns DTO list
+            var model = await _healthRecords.GetAllAsync(); 
             return View(model);
         }
 
-        // GET: /Admin/HealthRecords/Create
         public IActionResult Create()
         {
             return View(new HealthRecordCreateViewModel());
         }
 
-        // POST: /Admin/HealthRecords/Create
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(HealthRecordCreateViewModel vm)
@@ -50,7 +47,6 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/HealthRecords/Edit/5
         public async Task<IActionResult> Edit(int id)
         {
             var item = (await _healthRecords.GetAllAsync()).FirstOrDefault(r => r.Id == id);
@@ -68,7 +64,6 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return View(vm);
         }
 
-        // POST: /Admin/HealthRecords/Edit
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(HealthRecordEditViewModel vm)
@@ -91,16 +86,15 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: /Admin/HealthRecords/Delete/5
         public async Task<IActionResult> Delete(int id)
         {
             var model = await _healthRecords.GetForDeleteAsync(id);
             if (model is null) return NotFound();
 
-            return View(model); // uses HealthRecordDeleteDto
+            return View(model); 
         }
 
-        // POST: /Admin/HealthRecords/DeleteConfirmed/5
+        
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)

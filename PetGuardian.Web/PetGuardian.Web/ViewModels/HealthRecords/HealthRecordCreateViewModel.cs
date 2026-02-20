@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PetGuardian.Services.Models.HealthRecords
+namespace PetGuardian.Web.ViewModels.HealthRecords
 {
     public class HealthRecordCreateViewModel
     {
