@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj": {}
+    "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
+    "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj",
+        "projectUniqueName": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj",
         "projectName": "PetGuardian.Data",
-        "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj",
-        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\obj\\",
+        "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj",
+        "packagesPath": "C:\\Users\\Tedi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Tedi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -91,24 +91,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj": {
+    "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
+        "projectUniqueName": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
         "projectName": "PetGuardian.Services",
-        "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
-        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\obj\\",
+        "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj",
+        "packagesPath": "C:\\Users\\Tedi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Tedi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -123,8 +123,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
-                "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj"
+              "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
+                "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj"
               }
             }
           }
@@ -139,7 +139,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -160,24 +160,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj": {
+    "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj",
+        "projectUniqueName": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj",
         "projectName": "PetGuardian.Web",
-        "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj",
-        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\obj\\",
+        "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\PetGuardian.Web.csproj",
+        "packagesPath": "C:\\Users\\Tedi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Web\\PetGuardian.Web\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Tedi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -192,11 +192,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
-                "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj"
+              "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj": {
+                "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Data\\PetGuardian.Data.csproj"
               },
-              "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj": {
-                "projectPath": "C:\\Users\\Lenovo\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj"
+              "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj": {
+                "projectPath": "C:\\Users\\Tedi\\Desktop\\PetGuardian\\PetGuardian.Services\\PetGuardian.Services.csproj"
               }
             }
           }
@@ -211,7 +211,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -267,7 +267,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

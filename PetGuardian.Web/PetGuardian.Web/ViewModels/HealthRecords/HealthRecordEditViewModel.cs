@@ -12,8 +12,8 @@ namespace PetGuardian.Web.ViewModels.HealthRecords
         public DateOnly VetVisitDate { get; set; }
         public string Diagnosis { get; set; } = string.Empty;
         public string Treatment { get; set; } = string.Empty;
-        public int PetId { get; set; }
-
+        public string PetName { get; set; } = null!;
+        public int PetId { get; set; } 
     }
 
 }

@@ -1,0 +1,256 @@
+﻿@using PetGuardian.Services.Models.Pets
+@model IReadOnlyCollection<PetListItemDto>
+
+@{
+    ViewData["Title"] = "Pets";
+}
+
+<style>
+    :root {
+        --ink: #564D65;
+        --muted: #ADA8B6;
+        --mint: #E8FCCF;
+        --green: #137547;
+        --greenDark: #054A29;
+        --border: rgba(86,77,101,.18);
+        --shadow: 0 18px 55px rgba(0,0,0,.10);
+        --radius: 22px;
+    }
+
+    .pg-page {
+        background: radial-gradient(1000px 460px at 50% -18%, rgba(232,252,207,.85), transparent 60%), radial-gradient(900px 380px at 10% 20%, rgba(173,168,182,.20), transparent 55%), radial-gradient(900px 380px at 90% 25%, rgba(19,117,71,.14), transparent 55%), #fff;
+        border-radius: 18px;
+        padding: 28px 0;
+    }
+
+    .pg-card {
+        background: rgba(255,255,255,.92);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+    }
+
+    .pg-head {
+        padding: 18px 20px;
+        border-bottom: 1px solid rgba(0,0,0,.06);
+        background: linear-gradient(135deg, rgba(5,74,41,.08), rgba(232,252,207,.75));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .pg-title {
+        margin: 0;
+        font-size: 26px;
+        font-weight: 950;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+    }
+
+    .pg-sub {
+        margin: 4px 0 0;
+        color: rgba(86,77,101,.78);
+        font-size: 13.5px;
+    }
+
+    .pg-btn {
+        border-radius: 16px;
+        padding: 10px 14px;
+        font-weight: 900;
+        border: 1px solid transparent;
+        transition: transform .06s ease, filter .15s ease, box-shadow .15s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .pg-btn:active {
+            transform: translateY(1px);
+        }
+
+    .pg-btn-primary {
+        color: #fff;
+        background: linear-gradient(135deg, var(--green), var(--greenDark));
+        box-shadow: 0 14px 28px rgba(5,74,41,.16);
+    }
+
+        .pg-btn-primary:hover {
+            filter: brightness(1.02);
+            color: #fff;
+        }
+
+    .pg-btn-ghost {
+        color: var(--ink);
+        background: rgba(173,168,182,.18);
+        border-color: rgba(86,77,101,.16);
+    }
+
+        .pg-btn-ghost:hover {
+            box-shadow: 0 0 0 4px rgba(173,168,182,.22);
+            color: var(--ink);
+        }
+
+    .pg-body {
+        padding: 18px 20px 20px;
+    }
+
+    .pg-alert {
+        border-radius: 16px;
+        padding: 12px 14px;
+        border: 1px solid var(--border);
+        background: rgba(232,252,207,.55);
+        color: var(--ink);
+        font-weight: 800;
+        margin-bottom: 14px;
+    }
+
+        .pg-alert.pg-error {
+            border-color: rgba(220,53,69,.22);
+            background: rgba(220,53,69,.06);
+            color: #b02a37;
+        }
+
+    .pg-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        overflow: hidden;
+        border-radius: 18px;
+        border: 1px solid rgba(86,77,101,.14);
+        background: #fff;
+    }
+
+        .pg-table thead th {
+            background: rgba(232,252,207,.65);
+            color: var(--ink);
+            font-weight: 950;
+            font-size: 13px;
+            letter-spacing: .01em;
+            padding: 12px 12px;
+            border-bottom: 1px solid rgba(86,77,101,.14);
+            white-space: nowrap;
+        }
+
+        .pg-table tbody td {
+            padding: 12px 12px;
+            border-bottom: 1px solid rgba(86,77,101,.10);
+            color: rgba(86,77,101,.92);
+            vertical-align: middle;
+        }
+
+        .pg-table tbody tr:hover td {
+            background: rgba(173,168,182,.10);
+        }
+
+    .pg-actions {
+        display: flex;
+        gap: 8px;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .pg-pill {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-weight: 900;
+        font-size: 12px;
+        background: rgba(19,117,71,.12);
+        color: var(--greenDark);
+        border: 1px solid rgba(19,117,71,.18);
+    }
+
+    .pg-empty {
+        border: 1px dashed rgba(86,77,101,.22);
+        border-radius: 18px;
+        padding: 18px;
+        color: rgba(86,77,101,.78);
+        background: rgba(255,255,255,.7);
+    }
+</style>
+
+<div class="pg-page">
+    <div class="container">
+        <div class="pg-card">
+            <div class="pg-head">
+                <div>
+                    <h1 class="pg-title">Pets</h1>
+                    <p class="pg-sub">Manage your pets list: create, edit, and delete.</p>
+                </div>
+
+                <a class="pg-btn pg-btn-primary" asp-area="" asp-controller="Pet" asp-action="Create">
+                    + Add Pet
+                </a>
+            </div>
+
+            <div class="pg-body">
+
+                @if (TempData["Error"] is not null)
+                {
+                    <div class="pg-alert pg-error">@TempData["Error"]</div>
+                }
+                @if (TempData["Message"] is not null)
+                {
+                    <div class="pg-alert">@TempData["Message"]</div>
+                }
+
+                @if (Model is null || !Model.Any())
+                {
+                    <div class="pg-empty">
+                        <div style="font-weight:950; color:var(--ink);">No pets yet.</div>
+                        <div style="margin-top:6px;">Click <b>Add Pet</b> to create your first record.</div>
+                    </div>
+                }
+                else
+                {
+                    <table class="pg-table">
+                        <thead>
+                            <tr>
+                                <th style="width:70px;">Id</th>
+                                <th>Name</th>
+                                <th>Species</th>
+                                <th>Breed</th>
+                                <th>Birth Date</th>
+                                <th>Weight</th>
+                                <th>Owner</th>
+                                <th style="width:210px; text-align:right;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var p in Model)
+                            {
+                                <tr>
+                                    <td><span class="pg-pill">#@p.Id</span></td>
+                                    <td style="color:var(--ink); font-weight:900;">@p.Name</td>
+                                    <td>@p.Species</td>
+                                    <td>@p.Breed</td>
+                                    <td>@p.BirthDate.ToString("yyyy-MM-dd")</td>
+                                    <td>@p.Weight</td>
+                                    <td>@p.OwnerName</td>
+                                    <td>
+                                        <div class="pg-actions">
+                                            <a class="pg-btn pg-btn-ghost"
+                                               asp-area="" asp-controller="Pet" asp-action="Edit" asp-route-id="@p.Id">
+                                                Edit
+                                            </a>
+                                            <a class="pg-btn pg-btn-ghost"
+                                               style="border-color: rgba(220,53,69,.22); background: rgba(220,53,69,.06); color:#b02a37;"
+                                               asp-area="" asp-controller="Pet" asp-action="Delete" asp-route-id="@p.Id">
+                                                Delete
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+            </div>
+        </div>
+    </div>
+</div>

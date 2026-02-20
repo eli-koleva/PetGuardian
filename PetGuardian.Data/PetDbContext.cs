@@ -20,14 +20,16 @@ namespace PetGuardian.Data
             base.OnModelCreating(modelBuilder);
 
             modelBuilder.Entity<CareReminder>()
-                .HasOne<Pet>()
+                .HasOne(cr => cr.Pet)
                 .WithMany(p => p.CareReminders)
-                .HasForeignKey(cr => cr.PetId);
+                .HasForeignKey(cr => cr.PetId)
+                .OnDelete(DeleteBehavior.NoAction);
 
             modelBuilder.Entity<HealthRecord>()
-                .HasOne<Pet>()
+                .HasOne(hr => hr.Pet)
                 .WithMany(p => p.HealthRecords)
-                .HasForeignKey(hr => hr.PetId);
+                .HasForeignKey(hr => hr.PetId)
+                .OnDelete(DeleteBehavior.NoAction);
         }
     }
 }

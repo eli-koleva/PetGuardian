@@ -25,7 +25,7 @@ namespace PetGuardian.Services.Services
             var healthRecords = await _context.HealthRecords
                 .AsNoTracking()
                 .OrderBy(r => r.Id)
-                .Include(r => r.PetId)
+                .Include(r => r.Pet)
                 .Select(r => new HealthRecordListItemDto
                 {
                     Id = r.Id,

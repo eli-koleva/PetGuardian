@@ -4,20 +4,18 @@
 
 <style>
     :root {
-        /* 👉 Replace these with the colors you sent me */
-        --pg-primary: #2AA198; /* main */
-        --pg-secondary: #6C5CE7; /* secondary */
-        --pg-accent: #FF6B6B; /* accent */
-        --pg-bg: #F7F9FC; /* background */
-        --pg-dark: #1F2937; /* text */
-        --pg-muted: #6B7280; /* muted text */
+        --pg-primary: #2AA198; 
+        --pg-secondary: #6C5CE7; 
+        --pg-accent: #FF6B6B; 
+        --pg-bg: #F7F9FC; 
+        --pg-dark: #1F2937; 
+        --pg-muted: #6B7280; 
     }
 
     .pg-page {
         background: var(--pg-bg);
     }
 
-    /* HERO */
     .pg-hero {
         background: linear-gradient(135deg, var(--pg-primary), var(--pg-secondary));
         color: white;
@@ -72,7 +70,6 @@
             color: white;
         }
 
-    /* FEATURES */
     .pg-section-title {
         color: var(--pg-dark);
     }
@@ -106,7 +103,6 @@
         color: var(--pg-muted);
     }
 
-    /* ABOUT */
     .pg-about {
         background: white;
         border-radius: 1.5rem;
@@ -119,7 +115,6 @@
             box-shadow: 0 10px 30px rgba(15,23,42,.12);
         }
 
-    /* CTA */
     .pg-cta {
         background: linear-gradient(135deg, rgba(42,161,152,.12), rgba(108,92,231,.12));
         border: 1px solid rgba(15,23,42,.06);
@@ -129,7 +124,6 @@
 
 <div class="pg-page">
 
-    <!-- HERO SECTION -->
     <section class="py-5">
         <div class="container">
             <div class="pg-hero p-5 p-md-6">
@@ -139,16 +133,10 @@
                 <p class="lead mb-4" style="max-width: 52rem; opacity:.95;">
                     Your trusted digital assistant for pet care, health, and happiness.
                 </p>
-
-                <div class="d-flex flex-wrap gap-2">
-                    <a class="btn btn-lg pg-btn-primary px-4" href="/Users/Create">Get Started</a>
-                    <a class="btn btn-lg pg-btn-outline px-4" href="/Pets">View Pets</a>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- FEATURES SECTION -->
     <section class="py-5">
         <div class="container">
             <h2 class="text-center pg-section-title mb-5">Why choose PetGuardian?</h2>
@@ -187,7 +175,6 @@
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
     <section class="py-5">
         <div class="container">
             <div class="pg-about p-4 p-md-5">
@@ -215,17 +202,11 @@
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
     <section class="py-5">
         <div class="container">
             <div class="pg-cta p-4 p-md-5 text-center">
                 <h2 class="pg-section-title mb-2">Contact Us</h2>
                 <p class="mb-4" style="color: var(--pg-muted);">If you have any questions or feedback, don't hesitate to reach out!</p>
-                <a class="btn btn-lg px-4"
-                   style="background: var(--pg-primary); border-color: var(--pg-primary); color: white;"
-                   href="mailto:support@petguardian.com">
-                    Email Support
-                </a>
             </div>
         </div>
     </section>

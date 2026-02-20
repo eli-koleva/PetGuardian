@@ -24,7 +24,7 @@ namespace PetGuardian.Services.Services
             var careReminders = await _context.CareReminders
                 .AsNoTracking()
                 .OrderBy(r => r.Id)
-                .Include(r => r.PetId)
+                .Include(r => r.Pet)
                 .Select(r => new CareReminderListItemDto
                 {
                     Id = r.Id,

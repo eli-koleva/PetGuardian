@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
+using System.Runtime;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -14,6 +15,7 @@ namespace PetGuardian.Data.Entities
         public string ReminderType { get; set; } = string.Empty;
         public DateOnly NextDueDate { get; set; }
         public int PetId { get; set; }
+        public Pet Pet { get; set; }
 
     }
 }

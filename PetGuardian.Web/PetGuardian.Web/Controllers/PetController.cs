@@ -3,16 +3,15 @@ using Microsoft.AspNetCore.Mvc;
 using PetGuardian.Services.Contracts;
 using PetGuardian.Services.Models.Pets;
 using PetGuardian.Web.ViewModels.Pets;
+using System.Security.Claims;
 
-namespace PetGuardian.Web.Areas.Admin.Controllers
+namespace PetGuardian.Web.Controllers
 {
-   // [Area("Admin")]
-    //[Authorize(Roles = "Admin")]
-    public class PetsController : Controller
+    public class PetController : Controller
     {
         private readonly IPetService _pets;
 
-        public PetsController(IPetService pets)
+        public PetController(IPetService pets)
         {
             _pets = pets;
         }
@@ -36,6 +35,10 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
             if (!ModelState.IsValid)
                 return View(vm);
 
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier); 
+            if (string.IsNullOrEmpty(ownerId))
+                return Challenge(); 
+
             var dto = new PetCreateDto
             {
                 Name = vm.Name,
@@ -43,12 +46,13 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
                 Breed = vm.Breed,
                 BirthDate = vm.BirthDate,
                 Weight = vm.Weight,
-                OwnerId = vm.OwnerId
+                OwnerId = ownerId 
             };
 
             await _pets.CreateAsync(dto);
             return RedirectToAction(nameof(Index));
         }
+
 
         public async Task<IActionResult> Edit(int id)
         {
@@ -63,8 +67,6 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
                 Breed = pet.Breed,
                 BirthDate = pet.BirthDate,
                 Weight = pet.Weight,
-                // OwnerId not available in PetListItemDto; keep it in the form if you want,
-                // but you'll need service support to load it.
             };
 
             return View(vm);

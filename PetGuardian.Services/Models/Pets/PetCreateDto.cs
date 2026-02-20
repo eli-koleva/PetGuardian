@@ -14,6 +14,6 @@ namespace PetGuardian.Services.Models.Pets
         public string Breed { get; set; } = string.Empty;
         public DateOnly BirthDate { get; set; }
         public double Weight { get; set; }
-        public int OwnerId { get; set; }
+        public string OwnerId { get; set; }
     }
 }

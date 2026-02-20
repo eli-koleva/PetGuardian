@@ -1,30 +1,50 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using PetGuardian.Services.Contracts;
 using PetGuardian.Services.Models.HealthRecords;
 using PetGuardian.Web.ViewModels.HealthRecords;
+using System.Security.Claims;
 
-namespace PetGuardian.Web.Areas.Admin.Controllers
+namespace PetGuardian.Web.Controllers
 {
-   // [Area("Admin")]
-    //[Authorize(Roles = "Admin")]
-    public class HealthRecordsController : Controller
+    public class HealthRecordController : Controller
     {
         private readonly IHealthRecord _healthRecords;
+        private readonly IPUserService _userService;
 
-        public HealthRecordsController(IHealthRecord healthRecords)
+        public HealthRecordController(IHealthRecord healthRecords, IPUserService userService)
         {
             _healthRecords = healthRecords;
+            _userService = userService;
         }
 
         public async Task<IActionResult> Index()
         {
-            var model = await _healthRecords.GetAllAsync(); 
-            return View(model);
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var myPets = await _userService.GetPetsAsync(ownerId);
+
+            var petNames = myPets.ToDictionary(p => p.Id, p => p.Name);
+            ViewBag.PetNames = petNames;
+
+            var model = await _healthRecords.GetAllAsync();
+
+            var onlyMine = model.Where(r => petNames.ContainsKey(r.PetId)).ToList();
+
+            return View(onlyMine);
         }
 
-        public IActionResult Create()
+
+        public async Task<IActionResult> Create()
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            ViewBag.Pets = new SelectList(pets, "Id", "Name");
+
             return View(new HealthRecordCreateViewModel());
         }
 
@@ -32,8 +52,20 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(HealthRecordCreateViewModel vm)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            ViewBag.Pets = new SelectList(pets, "Id", "Name", vm.PetId);
+
             if (!ModelState.IsValid)
                 return View(vm);
+
+            if (!pets.Any(p => p.Id == vm.PetId))
+            {
+                ModelState.AddModelError(nameof(vm.PetId), "Invalid pet selection.");
+                return View(vm);
+            }
 
             var dto = new HealthRecordCreateDto
             {
@@ -49,8 +81,16 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
 
         public async Task<IActionResult> Edit(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+
             var item = (await _healthRecords.GetAllAsync()).FirstOrDefault(r => r.Id == id);
             if (item is null) return NotFound();
+
+            var pet = pets.FirstOrDefault(p => p.Id == item.PetId);
+            if (pet is null) return Forbid();
 
             var vm = new HealthRecordEditViewModel
             {
@@ -58,7 +98,8 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
                 VetVisitDate = item.VetVisitDate,
                 Diagnosis = item.Diagnosis,
                 Treatment = item.Treatment,
-                PetId = item.PetId
+                PetId = item.PetId,
+                PetName = pet.Name
             };
 
             return View(vm);
@@ -68,6 +109,16 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(HealthRecordEditViewModel vm)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+
+            vm.PetName = pets.FirstOrDefault(p => p.Id == vm.PetId)?.Name ?? vm.PetName;
+
+            if (!pets.Any(p => p.Id == vm.PetId))
+                return Forbid();
+
             if (!ModelState.IsValid)
                 return View(vm);
 
@@ -88,17 +139,37 @@ namespace PetGuardian.Web.Areas.Admin.Controllers
 
         public async Task<IActionResult> Delete(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            var myPetIds = pets.Select(p => p.Id).ToHashSet();
+
             var model = await _healthRecords.GetForDeleteAsync(id);
             if (model is null) return NotFound();
 
-            return View(model); 
+            if (!myPetIds.Contains(model.PetId))
+                return Forbid();
+
+            return View(model);
         }
 
-        
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
+            var ownerId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (string.IsNullOrEmpty(ownerId)) return Challenge();
+
+            var pets = await _userService.GetPetsAsync(ownerId);
+            var myPetIds = pets.Select(p => p.Id).ToHashSet();
+
+            var model = await _healthRecords.GetForDeleteAsync(id);
+            if (model is null) return NotFound();
+
+            if (!myPetIds.Contains(model.PetId))
+                return Forbid();
+
             var deleted = await _healthRecords.DeleteAsync(id);
             if (!deleted)
             {

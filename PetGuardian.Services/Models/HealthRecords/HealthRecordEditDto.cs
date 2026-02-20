@@ -13,5 +13,6 @@ namespace PetGuardian.Services.Models.HealthRecords
         public string Diagnosis { get; set; } = string.Empty;
         public string Treatment { get; set; } = string.Empty;
         public int PetId { get; set; }
+        public string PetName { get; set; }
     }
 }

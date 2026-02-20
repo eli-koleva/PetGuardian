@@ -15,5 +15,6 @@ namespace PetGuardian.Data.Entities
         public string Diagnosis { get; set; } = string.Empty;
         public string Treatment { get; set; } = string.Empty;
         public int PetId { get; set; }
+        public Pet Pet { get; set; }
     }
 }
